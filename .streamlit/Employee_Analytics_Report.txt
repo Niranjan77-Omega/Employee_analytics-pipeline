@@ -1,0 +1,35 @@
+
+EMPLOYEE ANALYTICS
+WHAT WE FOUND ON DATA
+
+DATASET OVERVIEW
+Total Records: 4653
+Total Columns: 9
+
+KEY PERFORMANCE INDICATORS
+Employees Left: 1600
+Attrition Rate: 34.39%
+Average Age: 29.4
+Average Experience: 2.9
+
+ATTRITION FINDINGS
+City: Pune has the highest observed attrition rate at 50.39%.
+Education: Masters has the highest observed attrition rate at 48.80%.
+Gender: Female has the highest observed attrition rate at 47.15%.
+Payment Tier: 2 has the highest observed attrition rate at 59.91%.
+
+BENCH ANALYSIS
+             Total_Employees  Employees_Left  Attrition_Rate
+EVERBENCHED                                                 
+Yes                      478             217           45.40
+No                      4175            1383           33.13
+
+BUSINESS RECOMMENDATIONS
+1. Improve employee retention.
+2. Provide career development opportunities.
+3. Monitor employee benching.
+4. Review compensation.
+5. Improve employee engagement.
+
+Note: These are observational findings, not proof
+of causal relationships.
